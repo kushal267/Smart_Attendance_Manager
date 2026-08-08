@@ -16,7 +16,7 @@ and scheduled automated daily email dispatch
 
 ## 💾 Windows Installer
 Download the latest 1-click Windows installer from the Releases section:
-👉 [Download Smart_Attendance_Manager_Setup.exe](#) *(Add your GitHub releases link here)*
+👉 [Download Smart_Attendance_Manager_Setup.exe](#) *(sha256:393c43ab9acb9c655b520ade869ad5de8a068fc38187e47299bb8fd004967bd3)*
 
 ---
 
@@ -102,16 +102,78 @@ To completely bypass strict Windows Administrator restrictions, the application 
 
 ## ⚙️ System Workflow
 ```text
-Initial Admin Setup & Security Validation
+Initial Admin Setup & Security Validation (Create admin Password, Create Local Data Directory, Initialize SQLite Database)
           ↓
-Student Registration (50 frames captured)
+Student Registration (Admin Enters User Details , 50 frames captured )
           ↓
-AI Model Training (.pkl Generation)
+AI Model Training (.pkl Generation, Generate DeepFace Embeddings, Save Data into SQLite )
           ↓
 Live Biometric Recognition Scanning
           ↓
-Liveness Verification (Blink/Close Eyes for 2s)
+Liveness Verification (Detect Face and Compare with Registered Embedding ,Blink/Close Eyes for 2s,)
           ↓
-Attendance Logged Securely in SQLite
+Attendance Logged Securely in SQLite (Store Check-In Time, Store Check-Out Time)
+
           ↓
 Excel Export & Automated Email Dispatch
+```
+---
+
+# 💻 Installation
+## End Users
+1. Open the **Releases** section.
+2. Download:
+```
+Smart_Attendance_Manager_Setup.exe
+```
+3. Run the installer.
+4. Launch the application.
+
+---
+
+## Developers
+### Clone Repository
+```bash
+git clone https://github.com/YOUR_GITHUB_USERNAME/Smart_Attendance_Manager.git
+cd Smart_Attendance_Manager
+```
+### Create Virtual Environment
+```bash
+python -m venv .venv
+```
+Windows
+```bash
+.venv\Scripts\activate
+```
+Linux / macOS
+```bash
+source .venv/bin/activate
+```
+### Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+### Run Application
+```bash
+python gui.py
+```
+---
+
+# 📊 Future Improvements
+
+- Multi-Camera Terminal Support
+- Cloud Database Integration
+- Mobile Companion App
+- Fingerprint Integration
+
+# 👨‍💻 Developer
+
+**Kushal Patel**
+Btech Computer Science and Engineering , AKTU
+GitHub:
+https://github.com/kushal267
+LinkedIn:
+https://www.linkedin.com/in/kushal-patel-5195bb381/
+
+## ⭐ Support
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
