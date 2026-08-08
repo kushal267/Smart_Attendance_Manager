@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+
+# PyInstaller Folders
+build/
+dist/
+*.spec
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Executables
+*.exe
+
+# Database and User Data (Privacy)
+*.db
+*.pkl
+Dataset/
+Attendance_Reports/
+Smart_Attendance_Manager/
