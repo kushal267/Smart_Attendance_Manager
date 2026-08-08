@@ -4,25 +4,25 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-Enabled-green)
 ![DeepFace](https://img.shields.io/badge/DeepFace-AI-orange)
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-lightgrey)
+![SQLite](https://img.shields.io/badge/SQLite-Database-blue?logo=sqlite)
 
 ## 🚀 Overview
 **Smart Attendance Manager** is an AI-powered desktop application that automates attendance using facial recognition.
 The system utilizes **DeepFace**, **OpenCV**, and **TensorFlow** to recognize registered users accurately while performing **liveness detection** to prevent fake attendance using photos.
 
-The application is completely **offline**, stores all information locally using **SQLite**, and provides an intuitive **Tkinter GUI** for administrators and users
-and scheduled automated daily email dispatch
+The application is completely **offline**, stores all information locally using **SQLite**, and provides an intuitive **Tkinter GUI** for administrators and users and scheduled automated daily email dispatch
 
 ---
 
 ## 💾 Windows Installer
 Download the latest 1-click Windows installer from the Releases section:
-👉 [Download Smart_Attendance_Manager_Setup.exe](#) *(sha256:393c43ab9acb9c655b520ade869ad5de8a068fc38187e47299bb8fd004967bd3)*
+👉 [Download Smart_Attendance_Manager_Setup.exe](https://github.com/kushal267/Smart_Attendance_Manager/releases/tag/v1.0.0) *(sha256:393c43ab9acb9c655b520ade869ad5de8a068fc38187e47299bb8fd004967bd3)*
 
 ---
 
 ## ✨ Key Features
 *   **Dual Panel System:** Separate administrative configuration and user biometric check-in terminals.
-*   **Master Password Security:** Encrypted local SQLite database protection.
+*   **Master Password Security:** Local SQLite database protection.
 *   **DeepFace + OpenCV AI:** Highly accurate facial embedding and geometry detection.
 *   **Liveness Detection:** Requires users to close their eyes/blink for 2 seconds to successfully mark attendance, preventing photo spoofing.
 *   **Automated Emailing:** Automatically dispatches day-wise Excel reports at 6:00 PM via SMTP.
@@ -39,11 +39,14 @@ Download the latest 1-click Windows installer from the Releases section:
 | **OpenCV & Haar Cascades** | Real-time Face Detection & Image Processing |
 | **DeepFace & TensorFlow** | Deep Learning Facial Recognition |
 | **SQLite3** | Secure Local Database Management |
-| **Tkinter / PIL** | Graphical User Interface (GUI) |
+| **Tkinter / PIL(pillow)** | Graphical User Interface (GUI) |
+| **OpenPyXL** | Excel Report Generation & Formatting |
 | **Pandas** | Excel Data Export (.xlsx) |
-| **SMTPLib** | Automated Email Dispatch |
-| **PyInstaller & Inno Setup** | Executable & Installer Generation |
-
+| **smtplib** | Automated Email Dispatch |
+| **Pickle** | Local Storage of AI Face Embeddings/Models |
+| **threading** | Background Tasks & Scheduled Operations |
+| **PyInstaller** | Python Application → Windows Executable |
+| **Inno Setup** | Windows Installer Packaging |
 ---
 
 ## 📸 Application Screenshots
@@ -134,20 +137,15 @@ Smart_Attendance_Manager_Setup.exe
 ## Developers
 ### Clone Repository
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/Smart_Attendance_Manager.git
+git clone https://github.com/kushal267/Smart_Attendance_Manager.git
 cd Smart_Attendance_Manager
 ```
 ### Create Virtual Environment
 ```bash
 python -m venv .venv
 ```
-Windows
 ```bash
 .venv\Scripts\activate
-```
-Linux / macOS
-```bash
-source .venv/bin/activate
 ```
 ### Install Dependencies
 ```bash
@@ -169,11 +167,18 @@ python gui.py
 # 👨‍💻 Developer
 
 **Kushal Patel**
-Btech Computer Science and Engineering , AKTU
+
+B.tech Computer Science and Engineering, AKTU
+
 GitHub:
 https://github.com/kushal267
+
 LinkedIn:
 https://www.linkedin.com/in/kushal-patel-5195bb381/
+
+## ⚖️ License
+**Copyright (c) 2026 Kushal Patel. All Rights Reserved.**
+This project is intended for portfolio showcasing and educational evaluation. The source code may be viewed, but may not be copied, distributed, modified, or used for commercial purposes without explicit permission from the author.
 
 ## ⭐ Support
 If you found this project helpful, please consider giving it a ⭐ on GitHub.
